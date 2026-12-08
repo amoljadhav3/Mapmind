@@ -1,0 +1,6 @@
+flask>=3.0
+python-dotenv
+groq
+faiss-cpu
+sentence-transformers
+numpy
